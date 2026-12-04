@@ -2560,5 +2560,19 @@
     "email": "[email protected]",
     "fbn_profile": "",
     "fbn_listed": "No"
+  },
+  {
+    "layer": "Furniture Banks",
+    "name": "Evens Brutus Foundation",
+    "city": "Orlando",
+    "state": "FL",
+    "address": "4477 Edgewater Dr, Orlando, FL 32804, USA",
+    "website": "https://www.evensbrutusfoundation.org/",
+    "lat": "28.5996218",
+    "lng": "-81.4019194",
+    "phone": "(508) 260-5321",
+    "email": "info@evensbrutusfoundation.org",
+    "fbn_profile": "",
+    "fbn_listed": "No"
   }
 ]
