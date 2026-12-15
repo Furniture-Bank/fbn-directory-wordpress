@@ -2574,5 +2574,33 @@
     "email": "info@evensbrutusfoundation.org",
     "fbn_profile": "",
     "fbn_listed": "No"
+  },
+  {
+    "layer": "Furniture Banks",
+    "name": "Renesting Project, Inc.",
+    "city": "Bossier City",
+    "state": "LA",
+    "address": "1331 Driftwood Dr, Bossier City, LA 71111, USA",
+    "website": "https://renestingprojectinc.org/",
+    "lat": "32.5405439",
+    "lng": "-93.6856265",
+    "phone": "(318) 747-5520",
+    "email": "",
+    "fbn_profile": "",
+    "fbn_listed": "No"
+  },
+  {
+    "layer": "Canada",
+    "name": "Furnish Forward",
+    "city": "Vancouver",
+    "state": "BC",
+    "address": "",
+    "website": "https://furnishforward.ca/",
+    "lat": "",
+    "lng": "",
+    "phone": "(778) 288-3042",
+    "email": "info@furnishforward.ca",
+    "fbn_profile": "",
+    "fbn_listed": "No"
   }
 ]
