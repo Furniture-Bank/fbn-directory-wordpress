@@ -1289,20 +1289,6 @@
   },
   {
     "layer": "Furniture Banks",
-    "name": "The Furniture Bank of Oklahoma City (affiliated with First Baptist Church of OK City)",
-    "city": "Oklahoma City",
-    "state": "OK",
-    "address": "",
-    "website": "https://www.facebook.com/firstbaptistokc",
-    "lat": "35.4688692",
-    "lng": "-97.519539",
-    "phone": "",
-    "email": "",
-    "fbn_profile": "",
-    "fbn_listed": "No"
-  },
-  {
-    "layer": "Furniture Banks",
     "name": "Sharehouse Tulsa",
     "city": "Tulsa",
     "state": "OK",
