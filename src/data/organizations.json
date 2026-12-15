@@ -1443,20 +1443,6 @@
   },
   {
     "layer": "Furniture Banks",
-    "name": "Family Promise of Bell County",
-    "city": "Temple",
-    "state": "TX",
-    "address": "1411 E Avenue N, Temple, TX 76501",
-    "website": "https://www.familypromisebellcounty.org/",
-    "lat": "31.0791035",
-    "lng": "-97.3322963",
-    "phone": "(254) 773-9980",
-    "email": "",
-    "fbn_profile": "https://furniturebanks.org/directory/furniture-bank-of-east-bell-county-temple-texas/",
-    "fbn_listed": "Yes"
-  },
-  {
-    "layer": "Furniture Banks",
     "name": "Houston Furniture Bank",
     "city": "Houston",
     "state": "TX",
@@ -2740,6 +2726,20 @@
     "lng": "-113.8114640",
     "phone": "403-391-8675",
     "email": "shoestring@caoutreach.ca",
+    "fbn_profile": "",
+    "fbn_listed": "No"
+  },
+  {
+    "layer": "Canada",
+    "name": "Mada Community Centre",
+    "city": "Montreal",
+    "state": "QC",
+    "address": "6875 Boulevard Décarie, Montreal, QC H3W 3E4",
+    "website": "https://www.madacentre.com/services/furniture",
+    "lat": "45.4925403",
+    "lng": "-73.6482293",
+    "phone": "514-342-4969",
+    "email": "mada@madacentre.com",
     "fbn_profile": "",
     "fbn_listed": "No"
   }
